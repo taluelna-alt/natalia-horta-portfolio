@@ -1,0 +1,63 @@
+/* Ajuste de composición del proyecto de redes */
+.case-social .social-stage {
+  align-self: center;
+  display: block;
+  height: 660px;
+  min-height: 660px;
+  position: relative;
+  transform: none;
+}
+
+.case-social .social-card {
+  height: auto;
+  margin: 0;
+  position: absolute;
+  width: 36%;
+}
+
+.case-social .social-one {
+  left: 7%;
+  top: 12%;
+  transform: rotate(-7deg);
+  z-index: 1;
+}
+
+.case-social .social-two {
+  left: 32%;
+  top: 3%;
+  transform: rotate(2deg);
+  z-index: 2;
+}
+
+.case-social .social-three {
+  right: 7%;
+  top: 12%;
+  transform: rotate(7deg);
+  z-index: 3;
+}
+
+@media (max-width: 850px) {
+  .case-social .social-stage {
+    height: 480px;
+    min-height: 480px;
+  }
+
+  .case-social .social-card {
+    width: 41%;
+  }
+
+  .case-social .social-one {
+    left: 2%;
+    top: 12%;
+  }
+
+  .case-social .social-two {
+    left: 29%;
+    top: 4%;
+  }
+
+  .case-social .social-three {
+    right: 2%;
+    top: 12%;
+  }
+}

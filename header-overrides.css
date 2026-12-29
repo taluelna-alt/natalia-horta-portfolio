@@ -1,0 +1,94 @@
+/* Encabezado editorial */
+.topbar {
+  align-items: center;
+  background: rgba(245, 244, 240, 0.88);
+  border-bottom: 1px solid #1113;
+  gap: 3vw;
+  mix-blend-mode: normal;
+  padding: 18px 4vw;
+  backdrop-filter: blur(12px);
+}
+
+.wordmark,
+.wordmark:visited,
+.wordmark:hover {
+  color: var(--black) !important;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 1;
+  text-decoration: none !important;
+}
+
+.wordmark span {
+  color: var(--red);
+  font-family: 'DM Mono', monospace;
+  font-size: 8px;
+  letter-spacing: 0;
+  margin-left: 4px;
+  vertical-align: top;
+}
+
+.topbar nav {
+  align-items: center;
+  display: flex;
+  gap: 30px;
+  margin-left: auto;
+}
+
+.topbar nav a,
+.topbar nav a:visited,
+.topbar nav a:hover {
+  color: var(--black) !important;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  position: relative;
+  text-decoration: none !important;
+  text-transform: uppercase;
+}
+
+.topbar nav a::after {
+  background: var(--red);
+  bottom: -7px;
+  content: '';
+  height: 2px;
+  left: 0;
+  position: absolute;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+  width: 100%;
+}
+
+.topbar nav a:hover::after,
+.topbar nav a:focus-visible::after {
+  transform: scaleX(1);
+}
+
+.availability {
+  color: var(--grey);
+  font-size: 9px;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+@media (max-width: 850px) {
+  .topbar {
+    gap: 18px;
+    padding: 16px 6vw;
+  }
+
+  .wordmark {
+    font-size: 18px;
+  }
+
+  .topbar nav {
+    gap: 14px;
+  }
+
+  .topbar nav a {
+    font-size: 9px;
+  }
+}

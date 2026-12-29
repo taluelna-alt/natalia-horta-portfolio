@@ -1,0 +1,20 @@
+# Material de trabajo no utilizado por la web publicada
+assets/designs/
+assets/masters/
+assets/mockups/
+workana-optimizadas/
+
+# Archivos auxiliares y documentación interna
+CONCEPTO_TIENDA_CAT_JONES.md
+INVESTIGACION_COMPETENCIA_DIA_1.md
+PLAN_OPERATIVO.md
+capture_fullpage.js
+
+# Exportaciones duplicadas fuera de las carpetas publicadas
+black-orchids-home-mockup.png
+blanc-essence-home-mockup.png
+blancessence-home-real-full.png
+electrohermanos-home-mockup.png
+gloria-suzuki-home-mockup.png
+portada-diseno-redes-sociales.jpg
+portada-diseno-redes-sociales-v2.jpg

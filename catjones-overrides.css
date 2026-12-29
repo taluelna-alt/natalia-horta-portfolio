@@ -1,0 +1,6 @@
+/* Conserva las imágenes completas y reemplaza las franjas blancas por el color del escenario. */
+.case-catjones .cat-photo {
+  background: var(--acid);
+  object-fit: contain;
+  object-position: center;
+}
