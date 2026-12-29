@@ -82,7 +82,7 @@ const projectData = {
       { label: 'Aplicaciones', text: 'Producto, packaging, fotografía, publicidad, contenido para redes, tienda online y piezas comerciales.' },
       { label: 'Resultado', text: 'Un sistema de marca reconocible y flexible, capaz de acompañar nuevas líneas y puntos de contacto.' }
     ],
-    images: ['assets/workana/catjones/IMG_0746.jpg','assets/workana/catjones/IMG_0747.jpg','assets/workana/catjones/photo-output-24.png','assets/workana/catjones/photo-output-14.png','assets/workana/catjones/download-4.jpeg','assets/workana/catjones/download.jpeg','assets/workana/catjones/download-1.jpeg','assets/workana/catjones/download-3.jpeg','assets/workana/catjones/chau-comedero.png','assets/workana/catjones/6DD5030B.png']
+    images: ['assets/workana/catjones/IMG_0746.jpg','assets/workana/catjones/IMG_0747.jpg','assets/workana/catjones/photo-output-24.png','assets/workana/catjones/photo-output-14.png','assets/workana/catjones/download-4.jpeg','assets/workana/catjones/download.jpeg','assets/workana/catjones/download-1.jpeg','assets/workana/catjones/download-3.jpeg','assets/workana/catjones/chau-comedero.jpg','assets/workana/catjones/6DD5030B.png']
   },
   merch: {
     kicker: '02 / Catjones · Producto · Ilustración',
